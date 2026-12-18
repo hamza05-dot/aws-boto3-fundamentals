@@ -58,7 +58,7 @@ def menu():
         elif choice == "0":
             print("Exiting S3 Manager. Goodbye!")
             sys.exit(0)
-        else:2
+        else:
             print("Invalid option. Please try again.")
 
 if __name__ == "__main__":
